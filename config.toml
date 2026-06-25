@@ -1,0 +1,21 @@
+[llm]
+model = "mistral"
+base_url = "http://localhost:11434"
+temperature = 0.2
+max_retries = 2
+
+[pipeline]
+n_questions = 4
+n_search_terms = 2
+n_results_per_query = 5
+min_article_words = 100
+max_article_words_for_llm = 3000
+
+[scraper]
+timeout_seconds = 10
+request_delay_seconds = 1.5
+respect_robots_txt = true
+user_agent = "ResearchTrawler/0.1"
+
+[storage]
+db_path = "./research.db"

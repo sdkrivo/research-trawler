@@ -1,0 +1,38 @@
+{
+  "input_sentence": "The geopolitical impact of rare earth mineral scarcity",
+  "run_id": 1,
+  "model_used": "mistral",
+  "total_sources": 18,
+  "run_seconds": 47.3,
+  "timestamp": "2025-06-24T14:32:00Z",
+  "questions": [
+    {
+      "question": "Which countries control the majority of rare earth mineral reserves?",
+      "search_terms": [
+        "rare earth mineral reserves by country 2024",
+        "China rare earth dominance geopolitics"
+      ],
+      "articles": [
+        {
+          "url": "https://example.com/rare-earths",
+          "title": "China's Grip on Rare Earths",
+          "domain": "reuters.com",
+          "source_type": "news",
+          "relevance_score": 0.91,
+          "summary": "China controls approximately 60% of global rare earth production...",
+          "key_points": [
+            "China produces ~60% of global rare earths",
+            "US has restarted Mountain Pass mine to reduce dependence",
+            "Australia and Canada emerging as alternative suppliers"
+          ],
+          "cited_claims": [
+            {
+              "claim": "China dominates production",
+              "evidence": "China produced 168,000 metric tons in 2023 per USGS data"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
