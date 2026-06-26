@@ -1,7 +1,7 @@
 import json
 import re
-import ollama
 from typing import List
+from groq import Groq
 
 
 def _strip_fences(text: str) -> str:
@@ -20,22 +20,21 @@ def _parse_json_array(raw: str) -> list:
     return json.loads(cleaned)
 
 
-def _llm_call(model: str, base_url: str, temperature: float, prompt: str) -> str:
-    client = ollama.Client(host=base_url)
-    response = client.chat(
+def _llm_call(model: str, temperature: float, prompt: str) -> str:
+    client = Groq()
+    response = client.chat.completions.create(
         model=model,
         messages=[{"role": "user", "content": prompt}],
-        options={"temperature": temperature},
+        temperature=temperature,
     )
-    return response["message"]["content"]
+    return response.choices[0].message.content
 
 
 def decompose(
     sentence: str,
     n_questions: int = 4,
     n_search_terms: int = 2,
-    model: str = "mistral",
-    base_url: str = "http://localhost:11434",
+    model: str = "llama-3.1-8b-instant",
     temperature: float = 0.2,
     max_retries: int = 2,
 ) -> List[dict]:
@@ -46,13 +45,13 @@ def decompose(
     Returns list of dicts: [{"question": str, "search_terms": [str, ...]}, ...]
     """
     questions = _generate_questions(
-        sentence, n_questions, model, base_url, temperature, max_retries
+        sentence, n_questions, model, temperature, max_retries
     )
 
     results = []
     for question in questions:
         search_terms = _generate_search_terms(
-            question, n_search_terms, model, base_url, temperature, max_retries
+            question, n_search_terms, model, temperature, max_retries
         )
         results.append({"question": question, "search_terms": search_terms})
 
@@ -63,7 +62,6 @@ def _generate_questions(
     sentence: str,
     n: int,
     model: str,
-    base_url: str,
     temperature: float,
     max_retries: int,
 ) -> List[str]:
@@ -75,7 +73,7 @@ def _generate_questions(
     )
 
     for attempt in range(max_retries):
-        raw = _llm_call(model, base_url, temperature, prompt)
+        raw = _llm_call(model, temperature, prompt)
         try:
             questions = _parse_json_array(raw)
             if isinstance(questions, list) and all(isinstance(q, str) for q in questions):
@@ -94,7 +92,6 @@ def _generate_search_terms(
     question: str,
     n: int,
     model: str,
-    base_url: str,
     temperature: float,
     max_retries: int,
 ) -> List[str]:
@@ -106,7 +103,7 @@ def _generate_search_terms(
     )
 
     for attempt in range(max_retries):
-        raw = _llm_call(model, base_url, temperature, prompt)
+        raw = _llm_call(model, temperature, prompt)
         try:
             terms = _parse_json_array(raw)
             if isinstance(terms, list) and all(isinstance(t, str) for t in terms):

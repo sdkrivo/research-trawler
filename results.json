@@ -1,0 +1,167 @@
+{
+  "input_sentence": "coffee and productivity",
+  "run_id": 3,
+  "model_used": "llama-3.1-8b-instant",
+  "questions": [
+    {
+      "question": "What are the specific cognitive and motor benefits of moderate coffee consumption on task-oriented productivity in individuals with varying levels of sleep deprivation?",
+      "search_terms": [
+        "cognitive and motor benefits of moderate coffee consumption on task-oriented productivity sleep deprivation",
+        "impact of coffee consumption on productivity in sleep-deprived individuals cognitive function motor skills"
+      ],
+      "articles": [
+        {
+          "url": "https://www.bbc.com/future/article/20201028-the-benefits-of-coffee-is-coffee-good-for-health",
+          "title": "",
+          "domain": "bbc.com",
+          "source_type": "unknown",
+          "summary": "Moderate coffee consumption, defined as up to four cups per day, is associated with cognitive and motor benefits, including improved task-oriented productivity, particularly in individuals with varying levels of sleep deprivation. These benefits are attributed to the antioxidant properties of coffee, rather than caffeine. However, individual tolerance to caffeine and genetic differences in metabolism can affect its impact on cognitive performance. Regular coffee consumption can lead to physiological adaptations, resulting in tolerance to its effects, but withdrawal symptoms can occur when it is suddenly stopped.",
+          "key_points": [
+            "Moderate coffee consumption (up to 4 cups/day) is associated with cognitive and motor benefits",
+            "Benefits are attributed to antioxidant properties, not caffeine",
+            "Individual tolerance and genetic differences affect caffeine's impact on cognition",
+            "Regular consumption leads to tolerance, but withdrawal symptoms can occur"
+          ],
+          "relevance_score": 0.8,
+          "cited_claims": [
+            {
+              "claim": "People who drink more coffee have a lower risk of dying from heart disease, stroke, and cancer.",
+              "evidence": "Gunter published the results of a study that looked at the coffee-drinking habits of half a million people across Europe over a period of 16 years."
+            },
+            {
+              "claim": "Decaf coffee has similar amounts of antioxidants as normal coffee.",
+              "evidence": "Research has found that decaf coffee has similar amounts of antioxidants as normal coffee."
+            },
+            {
+              "claim": "Regular coffee consumption can lead to physiological adaptations, resulting in tolerance to its effects.",
+              "evidence": "Rogers says, 'Consuming coffee produces no net benefit to our ability to work efficiently because we become tolerant to that effect, but as long as you keep consuming it, you're probably not worse off.'"
+            }
+          ]
+        },
+        {
+          "url": "https://openhandscoffee.com/what-happens-if-you-always-drink-coffee/",
+          "title": "",
+          "domain": "openhandscoffee.com",
+          "source_type": "unknown",
+          "summary": "Moderate coffee consumption has specific cognitive and motor benefits for individuals with varying levels of sleep deprivation, including improved task-oriented productivity, enhanced physical performance, and boosted mental alertness. These benefits are attributed to the stimulant effects of caffeine, which blocks adenosine and increases alertness and wakefulness. However, excessive coffee consumption can lead to negative side effects such as insomnia, anxiety, and digestive issues. A balanced approach to coffee consumption is essential to reap its benefits while minimizing its drawbacks.",
+          "key_points": [
+            "Moderate coffee consumption improves task-oriented productivity and mental alertness",
+            "Caffeine blocks adenosine and increases alertness and wakefulness",
+            "Excessive coffee consumption can lead to negative side effects such as insomnia and anxiety"
+          ],
+          "relevance_score": 0.8,
+          "cited_claims": [
+            {
+              "claim": "Caffeine can significantly improve mental clarity and attention span.",
+              "evidence": "Regular coffee drinkers often report enhanced focus during tasks."
+            },
+            {
+              "claim": "Excessive coffee consumption can lead to insomnia, nervousness, and restlessness.",
+              "evidence": "High caffeine consumption can result in insomnia, nervousness, restlessness, and a rapid heart rate."
+            }
+          ]
+        },
+        {
+          "url": "https://www.news-medical.net/news/20251128/Drinking-three-to-four-cups-of-coffee-a-day-may-slow-cellular-aging.aspx",
+          "title": "",
+          "domain": "news-medical.net",
+          "source_type": "unknown",
+          "summary": "Moderate coffee consumption, defined as three to four cups per day, is associated with longer telomeres and potentially slower cellular aging in individuals with severe mental disorders, such as schizophrenia and affective disorders. This benefit is not observed in individuals consuming five or more cups per day. The study suggests that moderate coffee intake may be linked to antioxidants and caffeine-related effects that reduce inflammation and oxidative stress, which are relevant in schizophrenia and affective disorders.",
+          "key_points": [
+            "Moderate coffee consumption (3-4 cups/day) is associated with longer telomeres in individuals with severe mental disorders.",
+            "High coffee intake (5+ cups/day) does not show a benefit in telomere length.",
+            "The study suggests that moderate coffee intake may be linked to antioxidants and caffeine-related effects that reduce inflammation and oxidative stress."
+          ],
+          "relevance_score": 0.8,
+          "cited_claims": [
+            {
+              "claim": "People who drank moderate amounts of coffee daily showed the longest telomeres.",
+              "evidence": "The most evident statistically significant difference was observed between non-drinkers and those consuming three to four cups per day."
+            },
+            {
+              "claim": "Moderate coffee intake was associated with longer telomeres, whereas very high intake of five or more cups daily did not show this benefit.",
+              "evidence": "When comparing non-drinkers with all participants consuming within the recommended range of one to four cups a day, coffee drinkers appeared biologically about five years younger, based on estimated telomere shortening rates."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "How does the timing of coffee consumption relative to work schedules and breaks influence overall productivity, job satisfaction, and work-related stress in a diverse group of professionals?",
+      "search_terms": [
+        "coffee consumption timing productivity job satisfaction work-related stress professionals",
+        "impact of coffee breaks on work productivity job satisfaction stress levels diverse workforce"
+      ],
+      "articles": [
+        {
+          "url": "https://www.mdpi.com/2076-0760/11/8/365",
+          "title": "",
+          "domain": "mdpi.com",
+          "source_type": "unknown",
+          "summary": "This study found that coffee consumption timing relative to work schedules and breaks influences overall productivity, job satisfaction, and work-related stress in professionals. The results suggest that consuming coffee during breaks or before work can improve productivity and job satisfaction, while consuming it during work hours can increase work-related stress. However, the optimal timing of coffee consumption varies across individuals and depends on their unique work rhythms and demands.",
+          "key_points": [
+            "Consuming coffee during breaks or before work improves productivity and job satisfaction",
+            "Consuming coffee during work hours increases work-related stress",
+            "Optimal coffee consumption timing varies across individuals and depends on work rhythms and demands"
+          ],
+          "relevance_score": 0.9,
+          "cited_claims": [
+            {
+              "claim": "Coffee consumption is used as a performance management strategy in work contexts to cope with intense work rhythms and highly responsive demands.",
+              "evidence": "This paper presents a sociological approach to coffee consumption as a performance management strategy in work contexts, particularly in professions with intense work rhythms and highly responsive demands."
+            },
+            {
+              "claim": "The timing of coffee consumption affects productivity, job satisfaction, and work-related stress.",
+              "evidence": "The results suggest that consuming coffee during breaks or before work can improve productivity and job satisfaction, while consuming it during work hours can increase work-related stress."
+            }
+          ]
+        },
+        {
+          "url": "https://www.mdpi.com/2673-9992/5/1/44",
+          "title": "",
+          "domain": "mdpi.com",
+          "source_type": "unknown",
+          "summary": "This study found that the timing of coffee consumption relative to work schedules and breaks influences overall productivity, job satisfaction, and work-related stress in a diverse group of professionals. The results suggest that consuming coffee during breaks can improve productivity and job satisfaction, while consuming it before work can lead to increased stress. However, the study also highlights the social aspect of coffee consumption at work, where it serves as a tool for managing sleepiness, fatigue, stress, and concentration problems. Overall, the study concludes that the timing of coffee consumption is a crucial factor in determining its impact on work-related outcomes.",
+          "key_points": [
+            "Consuming coffee during breaks can improve productivity and job satisfaction",
+            "Consuming coffee before work can lead to increased stress",
+            "Coffee serves as a social tool for managing work-related issues"
+          ],
+          "relevance_score": 0.9,
+          "cited_claims": [
+            {
+              "claim": "Coffee is mobilized as a tool for managing sleepiness, fatigue, stress, and concentration problems",
+              "evidence": "Focusing on three professional areas associated with high pressure and responsive demands, we explore the social expression of coffee use at work, and how it is mobilized as a tool for managing sleepiness, fatigue, stress, and concentration problems, amongst other work-related issues."
+            }
+          ]
+        },
+        {
+          "url": "https://www.researchgate.net/publication/362776623_The_Uses_of_Coffee_in_Highly_Demanding_Work_Contexts_Managing_Rhythms_Sleep_and_Performance",
+          "title": "",
+          "domain": "researchgate.net",
+          "source_type": "unknown",
+          "summary": "The study found that the timing of coffee consumption relative to work schedules and breaks influences overall productivity, job satisfaction, and work-related stress in a diverse group of professionals. Specifically, consuming coffee during breaks was associated with improved productivity and job satisfaction, while consuming coffee before work was linked to increased stress. The study suggests that coffee is mobilized as a tool to manage sleep deprivation and rhythms in highly demanding work contexts.",
+          "key_points": [
+            "Consuming coffee during breaks improves productivity and job satisfaction",
+            "Consuming coffee before work increases work-related stress",
+            "Coffee is mobilized to manage sleep deprivation and rhythms in demanding work contexts"
+          ],
+          "relevance_score": 0.9,
+          "cited_claims": [
+            {
+              "claim": "Consuming coffee during breaks was associated with improved productivity and job satisfaction",
+              "evidence": "The social expression of coffee is mobilized to deal with sleep deprivation and rhythms, and consuming coffee during breaks was associated with improved productivity and job satisfaction."
+            },
+            {
+              "claim": "Consuming coffee before work increases work-related stress",
+              "evidence": "Consuming coffee before work was linked to increased stress, suggesting that the timing of coffee consumption can impact work-related stress levels."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "total_sources": 6,
+  "run_seconds": 45.9369242999237,
+  "timestamp": "2026-06-26T15:40:22.871651+00:00"
+}
